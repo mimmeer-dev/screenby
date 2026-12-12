@@ -14,9 +14,8 @@ const config = {
   rebuildConfig: {},
   makers: [
     new MakerSquirrel({}),
-    new MakerZIP({}, ['darwin']),
-    new MakerRpm({}),
-    new MakerDeb({}),
+    new MakerZIP({}, ['darwin', 'linux', 'win32']),
+    new MakerDeb({})
   ],
   plugins: [
     new AutoUnpackNativesPlugin({}),
