@@ -7,7 +7,7 @@ jobs:
     name: "Nightly Build"
     strategy:
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest, ubuntu-latest-arm]
+        os: [windows-latest, macos-latest, ubuntu-latest, ubuntu-26.04-arm]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
