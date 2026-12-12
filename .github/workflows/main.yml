@@ -3,6 +3,7 @@ on:
     - cron: "0 6 * * *"
 jobs:
   main:
+    name: "Nightly Build"
     strategy:
       matrix:
         os: [windows-latest, macos-latest, ubuntu-latest]
@@ -18,3 +19,4 @@ jobs:
         with:
           name: nightly-${{ matrix.os }}
           path: out/make/
+name: "Make nightly"
