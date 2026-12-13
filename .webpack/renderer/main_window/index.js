@@ -274,7 +274,7 @@ eval("{\n\n/* istanbul ignore next  */\nfunction styleTagTransform(css, styleEle
   \**************************/
 () {
 
-eval("{const timeElement = document.querySelector(\"#_time\");\n\nfunction updateTimeElement() {\n  /** @type {Date} */\n  const now = new Date()\n  timeElement.textContent = `${now.getHours()}:${now.getMinutes()}`;\n  requestAnimationFrame(updateTimeElement);\n}\n\nrequestAnimationFrame(updateTimeElement);//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9zcmMvd2ViL2Nsb2NrLmpzIiwibWFwcGluZ3MiOiJBQUFBOztBQUVBO0FBQ0EsYUFBYSxNQUFNO0FBQ25CO0FBQ0EsK0JBQStCLGVBQWUsR0FBRyxpQkFBaUI7QUFDbEU7QUFDQTs7QUFFQSIsInNvdXJjZXMiOlsid2VicGFjazovL3NjcmVlbmJ5Ly4vc3JjL3dlYi9jbG9jay5qcz9jNzA3Il0sInNvdXJjZXNDb250ZW50IjpbImNvbnN0IHRpbWVFbGVtZW50ID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIiNfdGltZVwiKTtcblxuZnVuY3Rpb24gdXBkYXRlVGltZUVsZW1lbnQoKSB7XG4gIC8qKiBAdHlwZSB7RGF0ZX0gKi9cbiAgY29uc3Qgbm93ID0gbmV3IERhdGUoKVxuICB0aW1lRWxlbWVudC50ZXh0Q29udGVudCA9IGAke25vdy5nZXRIb3VycygpfToke25vdy5nZXRNaW51dGVzKCl9YDtcbiAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKHVwZGF0ZVRpbWVFbGVtZW50KTtcbn1cblxucmVxdWVzdEFuaW1hdGlvbkZyYW1lKHVwZGF0ZVRpbWVFbGVtZW50KTsiXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///./src/web/clock.js\n\n}");
+eval("{const timeElement = document.querySelector(\"#_time\");\n\nfunction updateTimeElement() {\n  /** @type {Date} */\n  const now = new Date()\n  timeElement.textContent = `${String(now.getHours()).padStart(2, \"0\")}:${String(now.getMinutes()).padStart(2, \"0\")}`;\n  requestAnimationFrame(updateTimeElement);\n}\n\nrequestAnimationFrame(updateTimeElement);//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9zcmMvd2ViL2Nsb2NrLmpzIiwibWFwcGluZ3MiOiJBQUFBOztBQUVBO0FBQ0EsYUFBYSxNQUFNO0FBQ25CO0FBQ0EsK0JBQStCLHdDQUF3QyxHQUFHLDBDQUEwQztBQUNwSDtBQUNBOztBQUVBIiwic291cmNlcyI6WyJ3ZWJwYWNrOi8vc2NyZWVuYnkvLi9zcmMvd2ViL2Nsb2NrLmpzP2M3MDciXSwic291cmNlc0NvbnRlbnQiOlsiY29uc3QgdGltZUVsZW1lbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKFwiI190aW1lXCIpO1xuXG5mdW5jdGlvbiB1cGRhdGVUaW1lRWxlbWVudCgpIHtcbiAgLyoqIEB0eXBlIHtEYXRlfSAqL1xuICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpXG4gIHRpbWVFbGVtZW50LnRleHRDb250ZW50ID0gYCR7U3RyaW5nKG5vdy5nZXRIb3VycygpKS5wYWRTdGFydCgyLCBcIjBcIil9OiR7U3RyaW5nKG5vdy5nZXRNaW51dGVzKCkpLnBhZFN0YXJ0KDIsIFwiMFwiKX1gO1xuICByZXF1ZXN0QW5pbWF0aW9uRnJhbWUodXBkYXRlVGltZUVsZW1lbnQpO1xufVxuXG5yZXF1ZXN0QW5pbWF0aW9uRnJhbWUodXBkYXRlVGltZUVsZW1lbnQpOyJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///./src/web/clock.js\n\n}");
 
 /***/ },
 
@@ -362,7 +362,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _cl
 /******/ 	__webpack_require__.hmrF = () => ("main_window." + __webpack_require__.h() + ".hot-update.json");
 /******/ 	
 /******/ 	/* webpack/runtime/getFullHash */
-/******/ 	__webpack_require__.h = () => ("53262f75affff6d3411b");
+/******/ 	__webpack_require__.h = () => ("5027e0f8600d89f22d45");
 /******/ 	
 /******/ 	/* webpack/runtime/hasOwnProperty shorthand */
 /******/ 	__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop));

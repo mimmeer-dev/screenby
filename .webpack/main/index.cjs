@@ -1033,10 +1033,6 @@ module.exports = require("util");
 /******/ 		Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } });
 /******/ 	};
 /******/ 	
-/******/ 	/* webpack/runtime/compat */
-/******/ 	
-/******/ 	if (typeof __webpack_require__ !== 'undefined') __webpack_require__.ab = __dirname + "/native_modules/";
-/******/ 	
 /************************************************************************/
 let __webpack_exports__ = {};
 // This entry needs to be wrapped in an IIFE because it needs to be in strict mode.
@@ -1065,6 +1061,8 @@ const createWindow = () => {
     webPreferences: {
       preload: '/Users/archie/Docs/screenby/.webpack/renderer/main_window/preload.cjs',
     },
+    kiosk: true,
+    fullscreen: true
   });
 
   // and load the index.html of the app.
